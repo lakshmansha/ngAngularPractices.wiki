@@ -36,7 +36,7 @@ In Any **Terminal**:
 
  As Base Configuration:
 
--   On build remove app name in the output path in angular.json.
+-   On build remove an app name in the output path in angular.json.
 -   Set port in "start" under Scripts in package.json.
 -   Add "--prod" in "build" under Scripts in package.json.
 
