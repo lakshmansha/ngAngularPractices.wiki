@@ -40,8 +40,6 @@ In Angular Application, Only things interact with End Uses are Components via HT
 
 On-road head, we will discuss a lot of things.
 
- On-road head, we will discuss a lot of things. 
-
 **Looking forward to your comments and share your feedback**. 
  
 Until that, I am Lakshman, Signing Off.
