@@ -202,12 +202,13 @@ export enum LogLevel {
 
 In the Above Code We have handling the Error Log level to FireBase and stores all logs in colletion logging in Firebase Cloud Database.
 
-#### Step 8. Add Logging Server to Provider as below Code in app.module.ts
+#### Step 8. Add Logging Server and Fire Base Module to Provider as below Code in app.module.ts
 
 ```typescript
 import { NgModule } from '@angular/core';
 import { CommonModule } from '@angular/common';
 
+import { environment } from 'src/environments/environment';
 import { LoggingService } from './logging.service';
 
 @NgModule({
@@ -217,6 +218,7 @@ imports: [
     ...
     AngularFireModule.initializeApp(environment.FireBase),
     AngularFirestoreModule,
+    ...
 ],
 providers: [
     ...
