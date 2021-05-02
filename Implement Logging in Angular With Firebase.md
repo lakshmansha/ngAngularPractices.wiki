@@ -215,6 +215,8 @@ import { LoggingService } from './logging.service';
 imports: [
     CommonModule,
     ...
+    AngularFireModule.initializeApp(environment.FireBase),
+    AngularFirestoreModule,
 ],
 providers: [
     ...
