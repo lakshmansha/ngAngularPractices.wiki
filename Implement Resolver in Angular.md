@@ -16,7 +16,7 @@ The pre-requisites are
 
 For Code Editor its **VS Code**.
 
-# **What is Resolver**
+# **Resolver**
 
 In Angular Application, every page requires some information to display it.
 
