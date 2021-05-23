@@ -7,17 +7,18 @@ Today, We will go through Practices to be followed for Implement Service with Re
 If you're required to know,
 
 - Options to Setup Angular Environment [Click
-Here](https://angular-best-practices.blogspot.com/2020/07/setup-environment-for-angular-app.html)
+  Here](https://angular-best-practices.blogspot.com/2020/07/setup-environment-for-angular-app.html)
 - Practices for Your First Angular App [Click
-Here](https://angular-best-practices.blogspot.com/2020/08/your-first-angular-app.html)
+  Here](https://angular-best-practices.blogspot.com/2020/08/your-first-angular-app.html)
 - To Implement Your First Module [Click
-Here](https://angular-best-practices.blogspot.com/2020/08/implement-your-first-module.html)
+  Here](https://angular-best-practices.blogspot.com/2020/08/implement-your-first-module.html)
 
 I have covered things using Angular CLI in Windows.
 
-In all command, request to use Angular CLI installed in App's Dev Dependencies. 
+In all command, request to use Angular CLI installed in App's Dev Dependencies.
 
 In **package.json**
+
 ```json
 "scripts": {
     "ng": "ng",
@@ -49,7 +50,6 @@ By Default, every developer thing of Angular Service is only to consume data via
   - Authentication.
   - Validator, etc.,
 
-
 ## **Things to do**
 
 - Every Service required to be Singleton Service.
@@ -74,7 +74,7 @@ npm run ng generate service <folder>/<service-name>
 Sample to Create Service:
 
 ```
-PS C:\ngAngularPractices> npm run ng generate service hello/hello             
+PS C:\ngAngularPractices> npm run ng generate service hello/hello
 
 > ng-angular-practices@0.0.0 ng C:\ngAngularPractices
 > ng "generate" "service" "hello/hello"
@@ -104,11 +104,10 @@ Most people forgot about Resolver itself. It helps our application to way better
 
 Service & Resolver has to be like bread & butter to Solve Data dependencies on Page Load.
 
-
 ## **Things to know**
 
 - By default, we don't have the option to Create Resolver via Angular-CLI.
-- Add Angular Snippets from Extension Marketplace. Recommended is **"Angular Snippets (Version 9)"**  [Click Here](https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2)
+- Add Angular Snippets from Extension Marketplace. Recommended is **"Angular Snippets (Version 9)"** [Click Here](https://marketplace.visualstudio.com/items?itemName=johnpapa.Angular2)
 - Each Resolver can have only one resolve method.
 
 ## **Things to do**,
@@ -117,27 +116,26 @@ Service & Resolver has to be like bread & butter to Solve Data dependencies on P
 - Create Resolver and map with routes in Routing.
 - Add Resolver to Providers in Module.
 
-
 ## **Create it**,
 
 To Create Snippets Commands:
 
 ```typescript
-a-resolver
+a - resolver;
 ```
 
 The Below code will be generated,
 
 ```typescript
-import { Injectable } from '@angular/core';
-import { Resolve, ActivatedRouteSnapshot } from '@angular/router';
-import { Observable } from 'rxjs';
+import { Injectable } from "@angular/core";
+import { Resolve, ActivatedRouteSnapshot } from "@angular/router";
+import { Observable } from "rxjs";
 
-@Injectable({ providedIn: 'root' })
+@Injectable({ providedIn: "root" })
 export class YourResolver implements Resolve<any> {
-    resolve(route: ActivatedRouteSnapshot): Observable<any> | Promise<any> | any {
-        return ;
-    }
+  resolve(route: ActivatedRouteSnapshot): Observable<any> | Promise<any> | any {
+    return;
+  }
 }
 ```
 
@@ -157,8 +155,6 @@ Here](https://github.com/lakshmansha/ngAngularPractices/tree/service-resolver)
 
 On-road head, we will discuss a lot of things.
 
- On-road head, we will discuss a lot of things. 
+**Looking forward to your comments and share your feedback**.
 
-**Looking forward to your comments and share your feedback**. 
- 
 Until that, I am Lakshman, Signing Off.
